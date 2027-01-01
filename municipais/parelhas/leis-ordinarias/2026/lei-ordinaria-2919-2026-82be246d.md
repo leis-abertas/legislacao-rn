@@ -60,7 +60,7 @@ Federal 11.107/2005, Decreto Federal 6.017/2007, Lei Federal 8.080/90 (Lei Orgâ
 Público e pela regulamentação que vier a ser adotada pelos seus órgãos competentes.
 § 1º Somente será considerado consorciado o Ente da federação que ratificar por lei o Contrato de Consórcio Público e tiver a solicitação de ingresso
 homologada pela Assembleia Geral do Consórcio.
-§ 2º O Consórcio gozará da imunidade tributária de que trata o art. 150, VI, ―a‖, e § 2º, da Constituição Federal, bem como da isenção dos demais
+§ 2º O Consórcio gozará da imunidade tributária de que trata o art. 150, VI, “a”, e § 2º, da Constituição Federal, bem como da isenção dos demais
 tributos instituídos pelos entes consorciados.
 § 3º Ao Consórcio fica delegada a capacidade tributária ativa para retenção de imposto de renda retido na fonte sobre rendimentos pagos por ele a
 qualquer título.
@@ -280,8 +280,8 @@ XII - deliberar sobre a remuneração de novos cargos, a concessão de vantagens
 Consórcio.
 Cláusula 21 O quórum de deliberação da Assembleia Geral, ressalvadas as previsões estabelecidas ao longo deste instrumento que exigem maioria
 qualificada, será de:
-I - Unanimidade de votos de todos os consorciados para as competências dispostas no inciso VIII, alínea ―i‖ da cláusula anterior;
-II - Maioria absoluta de todos os consorciados para as competências dispostas nos incisos II, III, IV, VII, VIII alíneas ―g‖ e ―h‖, XIII do artigo
+I - Unanimidade de votos de todos os consorciados para as competências dispostas no inciso VIII, alínea “i” da cláusula anterior;
+II - Maioria absoluta de todos os consorciados para as competências dispostas nos incisos II, III, IV, VII, VIII alíneas “g” e “h”, XIII do artigo
 anterior
 
 www.diariomunicipal.com.br/femurn

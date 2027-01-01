@@ -30,14 +30,14 @@ IV – incentivar ações educativas sobre saúde mental, relações
 saudáveis de trabalho, prevenção ao assédio, comunicação não
 violenta e valorização do servidor público;
 
-―Estabelece diretrizes para a formulação e
+“Estabelece diretrizes para a formulação e
 implementação do Programa Municipal de Saúde
 Mental e Prevenção aos Riscos Psicossociais no
 Ambiente de Trabalho dos servidores públicos
 municipais de Lagoa Nova/RN, em consonância com
 o Gerenciamento de Riscos Ocupacionais previsto na
 Norma Regulamentadora nº 1 — NR-1, e dá outras
-providências‖.
+providências”.
 
 V – fortalecer, quando possível, mecanismos de acolhimento,
 orientação e encaminhamento dos servidores em situação de

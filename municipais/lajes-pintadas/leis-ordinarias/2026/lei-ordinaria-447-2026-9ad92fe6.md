@@ -91,12 +91,12 @@ Prefeito Municipal
 Excelentíssimo Senhor Presidente,
 Excelentíssimos Senhores Vereadores,
 Tenho a honra de submeter à elevada deliberação desta Egrégia Casa
-Legislativa o anexo Projeto de Lei que ―Autoriza o Poder Executivo
+Legislativa o anexo Projeto de Lei que “Autoriza o Poder Executivo
 Municipal a abrir Crédito Adicional Especial no valor de R$
 12.000,00 (doze mil reais) no Orçamento Geral do Município para o
 exercício de 2026, com o escopo de criar dotação orçamentária
 específica para o PROCAD SUAS em adequação às diretrizes do
-FNAS, e dá outras providências‖.
+FNAS, e dá outras providências”.
 O presente projeto justifica-se pela necessidade de fortalecer as ações
 de gestão, busca ativa e atualização cadastral das famílias inscritas no
 Cadastro Único no município. Conforme dados do VIS DATA da
