@@ -22,7 +22,7 @@ LEI MUNICIPAL Nº 446/2026 - DISPÕE SOBRE A POLITICA
 MUNICIPAL DE ALFABETIZAÇÃO
 LEI MUNICIPAL Nº 446 DE 09 DE OUTUBRO DE 2026.
 Institui a Política Municipal de Alfabetização e o
-Programa ―Lajes Pintadas Alfabetizada‖, estabelece
+Programa “Lajes Pintadas Alfabetizada”, estabelece
 diretrizes, objetivos, ações e mecanismos de
 acompanhamento da alfabetização e da recomposição
 das aprendizagens na Rede Municipal de Ensino, e dá
@@ -30,8 +30,8 @@ outras providências.
 A CÂMARA MUNICIPAL DE LAJES PINTADAS, ESTADO DO
 RIO GRANDE DO NORTE, aprova:
 Art. 1º Fica instituída, no âmbito do Município de Lajes Pintadas, a
-Política Municipal de Alfabetização, denominada ―Lajes Pintadas
-Alfabetizada‖, destinada à promoção da alfabetização de todas as
+Política Municipal de Alfabetização, denominada “Lajes Pintadas
+Alfabetizada”, destinada à promoção da alfabetização de todas as
 crianças da Rede Municipal de Ensino e à garantia do
 desenvolvimento das competências de leitura, escrita e compreensão
 adequadas a cada etapa da escolarização.
@@ -188,8 +188,8 @@ instituições públicas ou privadas, observada a legislação aplicável,
 para a realização de ações de formação, pesquisa, avaliação, produção
 ou disponibilização de materiais e apoio técnico-pedagógico.
 CAPÍTULO IV
-DO PROGRA A ―LAJE PINTADA ALFABETIZADA‖
-Art. 10. Fica instituído o Programa ―Lajes Pintadas Alfabetizada‖,
+DO PROGRA A “LAJE PINTADA ALFABETIZADA”
+Art. 10. Fica instituído o Programa “Lajes Pintadas Alfabetizada”,
 instrumento de execução da Política Municipal de Alfabetização.
 Art. 11. O Programa será destinado prioritariamente:
 I – às crianças matriculadas na educação infantil, como etapa
@@ -201,8 +201,8 @@ III – aos estudantes do 3º ao 5º ano que apresentem defasagens de
 aprendizagem em leitura e escrita; e
 IV – aos profissionais da educação envolvidos no processo de
 alfabetização.
-Art. 12. Constituem ações do Programa ―Lajes Pintadas
-Alfabetizada‖:
+Art. 12. Constituem ações do Programa “Lajes Pintadas
+Alfabetizada”:
 I – realização de avaliações diagnósticas periódicas;
 II – elaboração de planos de intervenção pedagógica;
 III – acompanhamento individualizado dos estudantes com
@@ -425,7 +425,7 @@ Prefeito Municipal
 Processo n°: 2026.012
 Interessado: Poder Executivo Municipal de Lajes Pintadas/RN
 Ref.: Lei Municipal n° 446/2026 - Institui a Política Municipal de
-Alfabetização e o Programa ―Lajes Pintadas Alfabetizada‖, estabelece
+Alfabetização e o Programa “Lajes Pintadas Alfabetizada”, estabelece
 
 www.diariomunicipal.com.br/femurn
 

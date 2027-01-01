@@ -90,7 +90,7 @@ Art. 11 - O § 2º, inciso III, do Art. 4º da LRF, que trata da evolução do p
 reaplicados em despesas de capital, salvo se destinados por lei aos regimes de previdência social, geral ou próprio dos servidores públicos. O
 Demonstrativo V - Origem e Aplicação dos Recursos Obtidos com a Alienação de Ativos estabelece de onde foram obtidos os recursos e onde foram aplicados.
 AVALIÇÃO DA SITUAÇÃO FINANCEIRA E ATUARIAL DO REGIME PRÓPRIO DA PREVIDENCIA DOS SERVIDORES PÚBLICOS
-Art. 12 – O §2º, Inciso IV, alínea ―a‖, do Art. 4º, da LRF, o Anexo das Metas Fiscais integrante da Lei de Diretrizes Orçamentarias – LDO, deverá conter a avaliação da situação financeira e atuarial do regime
+Art. 12 – O §2º, Inciso IV, alínea “a”, do Art. 4º, da LRF, o Anexo das Metas Fiscais integrante da Lei de Diretrizes Orçamentarias – LDO, deverá conter a avaliação da situação financeira e atuarial do regime
 próprio dos servidores municipais nos três últimos exercícios, estabelecendo comparativo de receitas e despesas previdenciárias, terminando por apurar o resultado previdenciário e a disponibilidade financeira do
 RPPS.
 ESTIMATIVA E COMPENSAÇÃO DA RENÚNCIA DE RECEITA
@@ -377,7 +377,7 @@ www.diariomunicipal.com.br/femurn
 
 Rio Grande do Norte , 15 de Outubro de 2026 • Diário Oficial dos Municípios do Estado do Rio Grande do Norte • ANO XVIII | Nº 3898
 Art. 42 - Os programas priorizados por esta Lei e previstos no Plano Plurianual 2026/2029, quando incluídos na Lei Orçamentária de 2027, serão submetidos à avaliação permanente pelos responsáveis, com a
-finalidade de acompanhar o cumprimento de seus objetivos, corrigir eventuais desvios e avaliar seus custos e as metas físicas estabelecidas (art. 4º, I, ―e‖, da LRF).
+finalidade de acompanhar o cumprimento de seus objetivos, corrigir eventuais desvios e avaliar seus custos e as metas físicas estabelecidas (art. 4º, I, “e”, da LRF).
 Capítulo V
 DAS DOTAÇÕES ORÇAMENTÁRIAS DESTINADAS AO PODER LEGISLATIVO
 Art. 43 - O Poder Legislativo Municipal encaminhará ao Poder Executivo até 30 (trinta) dias antes do prazo previsto na Lei Orgânica Municipal, sua respectiva proposta orçamentária, para fins de consolidação do
@@ -448,7 +448,7 @@ Art. 55 - Para efeito desta Lei e registros contábeis, entende-se como terceiri
 atividades ou funções guardem relação com atividades ou funções previstas no Plano de Cargos da Administração Municipal, ou ainda, atividades próprias da Administração Pública Municipal, devendo, nos casos
 em que haja utilização de materiais ou equipamentos de propriedade do contratado ou de terceiros, fazer as devidas deduções.
 Parágrafo Único - Quando a contratação de mão-de-obra envolver também fornecimento de materiais ou utilização de equipamentos de propriedade do contratado ou de terceiros, por não caracterizar substituição de
-servidores, a despesa será classificada em outros elementos de despesa que não o ―34 - Outras Despesas de Pessoal decorrentes de Contratos de Terceirização".
+servidores, a despesa será classificada em outros elementos de despesa que não o “34 - Outras Despesas de Pessoal decorrentes de Contratos de Terceirização".
 www.diariomunicipal.com.br/femurn
 
 448
@@ -675,7 +675,7 @@ Da Despesa Total é deduzido a estimativa de pagamento de Juros e Encargos da D�
 1.3. Resultado Primário
 É calculado pela diferença entre as receitas primarias e as despesas primárias. Representa a economia fiscal que o governo se disporá a alcançar visando a amortizar a dívida pública.
 1.4. Resultado Nominal
-O Manual de Demonstrativos Fiscais 14ª Edição define/recomenda a metodologia ―acima da linha‖ para ser utilizada no cálculo do Resultado Nominal do exercício financeiro de 2026 e para os dois exercícios
+O Manual de Demonstrativos Fiscais 14ª Edição define/recomenda a metodologia “acima da linha” para ser utilizada no cálculo do Resultado Nominal do exercício financeiro de 2026 e para os dois exercícios
 seguintes. Deduza do Resultado Primário os juros e encargos passivos (juros pagos), e adicione os juros e encargos ativos (juros recebidos).
 1.5. Dívida Pública Consolidada
 Conforme estabelece a LRF, a dívida pública consolidada ou fundada corresponde ao montante total das obrigações financeiras do ente da Federação, assumidas para amortização em prazo superior a doze meses,
